@@ -1084,3 +1084,53 @@ const EAMV27057$json = {
 final $typed_data.Uint8List eAMV27057Descriptor = $convert.base64Decode(
     'CglFQU1WMjcwNTcSOgoKZWFtdnQyNzE3ORgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0Vm'
     'FsdWVSCmVhbXZ0MjcxNzkSHgoKZWFtdnQyNzE4MBgCIAEoCVIKZWFtdnQyNzE4MA==');
+
+@$core.Deprecated('Use eAMV27058Descriptor instead')
+const EAMV27058$json = {
+  '1': 'EAMV27058',
+  '2': [
+    {'1': 'eamvt27181', '3': 1, '4': 1, '5': 9, '10': 'eamvt27181'},
+  ],
+};
+
+/// Descriptor for `EAMV27058`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27058Descriptor = $convert.base64Decode(
+    'CglFQU1WMjcwNTgSHgoKZWFtdnQyNzE4MRgBIAEoCVIKZWFtdnQyNzE4MQ==');
+
+@$core.Deprecated('Use eAMV27059Descriptor instead')
+const EAMV27059$json = {
+  '1': 'EAMV27059',
+  '2': [
+    {
+      '1': 'eamvt27182',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Struct',
+      '10': 'eamvt27182'
+    },
+    {'1': 'eamvt27183', '3': 2, '4': 1, '5': 9, '10': 'eamvt27183'},
+  ],
+};
+
+/// Descriptor for `EAMV27059`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27059Descriptor = $convert.base64Decode(
+    'CglFQU1WMjcwNTkSNwoKZWFtdnQyNzE4MhgBIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3'
+    'RSCmVhbXZ0MjcxODISHgoKZWFtdnQyNzE4MxgCIAEoCVIKZWFtdnQyNzE4Mw==');
+
+@$core.Deprecated('Use eAMV27060Descriptor instead')
+const EAMV27060$json = {
+  '1': 'EAMV27060',
+  '2': [
+    {'1': 'eamvt27184', '3': 1, '4': 1, '5': 9, '10': 'eamvt27184'},
+    {'1': 'eamvt27185', '3': 2, '4': 1, '5': 9, '10': 'eamvt27185'},
+    {'1': 'eamvt27186', '3': 3, '4': 1, '5': 9, '10': 'eamvt27186'},
+    {'1': 'eamvt27187', '3': 4, '4': 1, '5': 9, '10': 'eamvt27187'},
+  ],
+};
+
+/// Descriptor for `EAMV27060`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27060Descriptor = $convert.base64Decode(
+    'CglFQU1WMjcwNjASHgoKZWFtdnQyNzE4NBgBIAEoCVIKZWFtdnQyNzE4NBIeCgplYW12dDI3MT'
+    'g1GAIgASgJUgplYW12dDI3MTg1Eh4KCmVhbXZ0MjcxODYYAyABKAlSCmVhbXZ0MjcxODYSHgoK'
+    'ZWFtdnQyNzE4NxgEIAEoCVIKZWFtdnQyNzE4Nw==');
