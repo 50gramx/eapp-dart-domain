@@ -6235,14 +6235,22 @@ const EAMV27327$json = {
       '10': 'eamvt28390'
     },
     {'1': 'eamvt28391', '3': 9, '4': 1, '5': 9, '10': 'eamvt28391'},
-    {'1': 'eamvt28242', '3': 10, '4': 1, '5': 9, '10': 'eamvt28242'},
-    {'1': 'eamvt28243', '3': 11, '4': 1, '5': 9, '10': 'eamvt28243'},
-    {'1': 'eamvt28244', '3': 12, '4': 1, '5': 9, '10': 'eamvt28244'},
-    {'1': 'eamvt28250', '3': 13, '4': 1, '5': 9, '10': 'eamvt28250'},
-    {'1': 'eamvt28251', '3': 14, '4': 1, '5': 9, '10': 'eamvt28251'},
+    {
+      '1': 'eamvt28600',
+      '3': 10,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.ListValue',
+      '10': 'eamvt28600'
+    },
+    {'1': 'eamvt28242', '3': 11, '4': 1, '5': 9, '10': 'eamvt28242'},
+    {'1': 'eamvt28243', '3': 12, '4': 1, '5': 9, '10': 'eamvt28243'},
+    {'1': 'eamvt28244', '3': 13, '4': 1, '5': 9, '10': 'eamvt28244'},
+    {'1': 'eamvt28250', '3': 14, '4': 1, '5': 9, '10': 'eamvt28250'},
+    {'1': 'eamvt28251', '3': 15, '4': 1, '5': 9, '10': 'eamvt28251'},
     {
       '1': 'eamvt28252',
-      '3': 15,
+      '3': 16,
       '4': 3,
       '5': 11,
       '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27329',
@@ -6261,12 +6269,13 @@ final $typed_data.Uint8List eAMV27327Descriptor = $convert.base64Decode(
     'I4Mzg5GAcgAygLMj8uY29tbXVuaXR5LmFwcHMuZ3JhbXguZmlmdHkuemVyby5maWZ0eWdyYW14'
     'LnBvcnRmb2xpby5FQU1WMjczMjhSCmVhbXZ0MjgzODkSXwoKZWFtdnQyODM5MBgIIAMoCzI/Lm'
     'NvbW11bml0eS5hcHBzLmdyYW14LmZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFN'
-    'VjI3MzI4UgplYW12dDI4MzkwEh4KCmVhbXZ0MjgzOTEYCSABKAlSCmVhbXZ0MjgzOTESHgoKZW'
-    'FtdnQyODI0MhgKIAEoCVIKZWFtdnQyODI0MhIeCgplYW12dDI4MjQzGAsgASgJUgplYW12dDI4'
-    'MjQzEh4KCmVhbXZ0MjgyNDQYDCABKAlSCmVhbXZ0MjgyNDQSHgoKZWFtdnQyODI1MBgNIAEoCV'
-    'IKZWFtdnQyODI1MBIeCgplYW12dDI4MjUxGA4gASgJUgplYW12dDI4MjUxEl8KCmVhbXZ0Mjgy'
-    'NTIYDyADKAsyPy5jb21tdW5pdHkuYXBwcy5ncmFteC5maWZ0eS56ZXJvLmZpZnR5Z3JhbXgucG'
-    '9ydGZvbGlvLkVBTVYyNzMyOVIKZWFtdnQyODI1Mg==');
+    'VjI3MzI4UgplYW12dDI4MzkwEh4KCmVhbXZ0MjgzOTEYCSABKAlSCmVhbXZ0MjgzOTESOgoKZW'
+    'FtdnQyODYwMBgKIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWVSCmVhbXZ0Mjg2MDAS'
+    'HgoKZWFtdnQyODI0MhgLIAEoCVIKZWFtdnQyODI0MhIeCgplYW12dDI4MjQzGAwgASgJUgplYW'
+    '12dDI4MjQzEh4KCmVhbXZ0MjgyNDQYDSABKAlSCmVhbXZ0MjgyNDQSHgoKZWFtdnQyODI1MBgO'
+    'IAEoCVIKZWFtdnQyODI1MBIeCgplYW12dDI4MjUxGA8gASgJUgplYW12dDI4MjUxEl8KCmVhbX'
+    'Z0MjgyNTIYECADKAsyPy5jb21tdW5pdHkuYXBwcy5ncmFteC5maWZ0eS56ZXJvLmZpZnR5Z3Jh'
+    'bXgucG9ydGZvbGlvLkVBTVYyNzMyOVIKZWFtdnQyODI1Mg==');
 
 @$core.Deprecated('Use eAMV27328Descriptor instead')
 const EAMV27328$json = {
