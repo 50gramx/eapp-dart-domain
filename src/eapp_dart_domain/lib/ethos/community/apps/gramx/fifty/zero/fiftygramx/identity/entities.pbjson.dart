@@ -147,6 +147,7 @@ const EAMV31010$json = {
     {'1': 'eamvt31021', '3': 2, '4': 1, '5': 9, '10': 'eamvt31021'},
     {'1': 'eamvt31022', '3': 3, '4': 1, '5': 9, '10': 'eamvt31022'},
     {'1': 'eamvt31023', '3': 4, '4': 1, '5': 9, '10': 'eamvt31023'},
+    {'1': 'eamvt31059', '3': 5, '4': 1, '5': 9, '10': 'eamvt31059'},
   ],
 };
 
@@ -154,7 +155,8 @@ const EAMV31010$json = {
 final $typed_data.Uint8List eAMV31010Descriptor = $convert.base64Decode(
     'CglFQU1WMzEwMTASHgoKZWFtdnQzMTAyMBgBIAEoCVIKZWFtdnQzMTAyMBIeCgplYW12dDMxMD'
     'IxGAIgASgJUgplYW12dDMxMDIxEh4KCmVhbXZ0MzEwMjIYAyABKAlSCmVhbXZ0MzEwMjISHgoK'
-    'ZWFtdnQzMTAyMxgEIAEoCVIKZWFtdnQzMTAyMw==');
+    'ZWFtdnQzMTAyMxgEIAEoCVIKZWFtdnQzMTAyMxIeCgplYW12dDMxMDU5GAUgASgJUgplYW12dD'
+    'MxMDU5');
 
 @$core.Deprecated('Use eAMV31011Descriptor instead')
 const EAMV31011$json = {
@@ -163,13 +165,15 @@ const EAMV31011$json = {
     {'1': 'eamvt31024', '3': 1, '4': 1, '5': 9, '10': 'eamvt31024'},
     {'1': 'eamvt31025', '3': 2, '4': 1, '5': 9, '10': 'eamvt31025'},
     {'1': 'eamvt31026', '3': 3, '4': 1, '5': 9, '10': 'eamvt31026'},
+    {'1': 'eamvt31060', '3': 4, '4': 1, '5': 9, '10': 'eamvt31060'},
   ],
 };
 
 /// Descriptor for `EAMV31011`. Decode as a `google.protobuf.DescriptorProto`.
 final $typed_data.Uint8List eAMV31011Descriptor = $convert.base64Decode(
     'CglFQU1WMzEwMTESHgoKZWFtdnQzMTAyNBgBIAEoCVIKZWFtdnQzMTAyNBIeCgplYW12dDMxMD'
-    'I1GAIgASgJUgplYW12dDMxMDI1Eh4KCmVhbXZ0MzEwMjYYAyABKAlSCmVhbXZ0MzEwMjY=');
+    'I1GAIgASgJUgplYW12dDMxMDI1Eh4KCmVhbXZ0MzEwMjYYAyABKAlSCmVhbXZ0MzEwMjYSHgoK'
+    'ZWFtdnQzMTA2MBgEIAEoCVIKZWFtdnQzMTA2MA==');
 
 @$core.Deprecated('Use eAMV31012Descriptor instead')
 const EAMV31012$json = {

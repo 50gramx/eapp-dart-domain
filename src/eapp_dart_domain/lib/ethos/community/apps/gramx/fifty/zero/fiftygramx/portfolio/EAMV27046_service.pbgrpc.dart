@@ -62,6 +62,13 @@ class EAMV27046DiscoverServiceClient extends $grpc.Client {
     return $createUnaryCall(_$eAMC27029, request, options: options);
   }
 
+  $grpc.ResponseFuture<$0.EAMV27046> eAMC27170(
+    $0.EAMV27044 request, {
+    $grpc.CallOptions? options,
+  }) {
+    return $createUnaryCall(_$eAMC27170, request, options: options);
+  }
+
   // method descriptors
 
   static final _$eAMC27026 = $grpc.ClientMethod<$0.EAMV27040, $0.EAMV27046>(
@@ -79,6 +86,10 @@ class EAMV27046DiscoverServiceClient extends $grpc.Client {
   static final _$eAMC27029 = $grpc.ClientMethod<$0.EAMV27045, $0.EAMV27046>(
       '/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046DiscoverService/EAMC27029',
       ($0.EAMV27045 value) => value.writeToBuffer(),
+      $0.EAMV27046.fromBuffer);
+  static final _$eAMC27170 = $grpc.ClientMethod<$0.EAMV27044, $0.EAMV27046>(
+      '/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046DiscoverService/EAMC27170',
+      ($0.EAMV27044 value) => value.writeToBuffer(),
       $0.EAMV27046.fromBuffer);
 }
 
@@ -117,6 +128,13 @@ abstract class EAMV27046DiscoverServiceBase extends $grpc.Service {
         false,
         ($core.List<$core.int> value) => $0.EAMV27045.fromBuffer(value),
         ($0.EAMV27046 value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$0.EAMV27044, $0.EAMV27046>(
+        'EAMC27170',
+        eAMC27170_Pre,
+        false,
+        false,
+        ($core.List<$core.int> value) => $0.EAMV27044.fromBuffer(value),
+        ($0.EAMV27046 value) => value.writeToBuffer()));
   }
 
   $async.Future<$0.EAMV27046> eAMC27026_Pre(
@@ -150,4 +168,12 @@ abstract class EAMV27046DiscoverServiceBase extends $grpc.Service {
 
   $async.Future<$0.EAMV27046> eAMC27029(
       $grpc.ServiceCall call, $0.EAMV27045 request);
+
+  $async.Future<$0.EAMV27046> eAMC27170_Pre(
+      $grpc.ServiceCall $call, $async.Future<$0.EAMV27044> $request) async {
+    return eAMC27170($call, await $request);
+  }
+
+  $async.Future<$0.EAMV27046> eAMC27170(
+      $grpc.ServiceCall call, $0.EAMV27044 request);
 }
