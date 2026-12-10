@@ -385,3 +385,51 @@ const EAMV31024$json = {
 final $typed_data.Uint8List eAMV31024Descriptor = $convert.base64Decode(
     'CglFQU1WMzEwMjQSHgoKZWFtdnQzMTA1NxgBIAEoCVIKZWFtdnQzMTA1NxIeCgplYW12dDMxMD'
     'U4GAIgASgJUgplYW12dDMxMDU4');
+
+@$core.Deprecated('Use eAMV31025Descriptor instead')
+const EAMV31025$json = {
+  '1': 'EAMV31025',
+  '2': [
+    {'1': 'eamvt31061', '3': 1, '4': 1, '5': 9, '10': 'eamvt31061'},
+    {'1': 'eamvt31062', '3': 2, '4': 1, '5': 9, '10': 'eamvt31062'},
+    {'1': 'eamvt31063', '3': 3, '4': 1, '5': 9, '10': 'eamvt31063'},
+    {'1': 'eamvt31064', '3': 4, '4': 1, '5': 9, '10': 'eamvt31064'},
+    {'1': 'eamvt31065', '3': 5, '4': 1, '5': 9, '10': 'eamvt31065'},
+    {'1': 'eamvt31066', '3': 6, '4': 1, '5': 9, '10': 'eamvt31066'},
+    {'1': 'eamvt31067', '3': 7, '4': 1, '5': 9, '10': 'eamvt31067'},
+    {'1': 'eamvt31068', '3': 8, '4': 1, '5': 9, '10': 'eamvt31068'},
+    {'1': 'eamvt31069', '3': 9, '4': 1, '5': 9, '10': 'eamvt31069'},
+  ],
+};
+
+/// Descriptor for `EAMV31025`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV31025Descriptor = $convert.base64Decode(
+    'CglFQU1WMzEwMjUSHgoKZWFtdnQzMTA2MRgBIAEoCVIKZWFtdnQzMTA2MRIeCgplYW12dDMxMD'
+    'YyGAIgASgJUgplYW12dDMxMDYyEh4KCmVhbXZ0MzEwNjMYAyABKAlSCmVhbXZ0MzEwNjMSHgoK'
+    'ZWFtdnQzMTA2NBgEIAEoCVIKZWFtdnQzMTA2NBIeCgplYW12dDMxMDY1GAUgASgJUgplYW12dD'
+    'MxMDY1Eh4KCmVhbXZ0MzEwNjYYBiABKAlSCmVhbXZ0MzEwNjYSHgoKZWFtdnQzMTA2NxgHIAEo'
+    'CVIKZWFtdnQzMTA2NxIeCgplYW12dDMxMDY4GAggASgJUgplYW12dDMxMDY4Eh4KCmVhbXZ0Mz'
+    'EwNjkYCSABKAlSCmVhbXZ0MzEwNjk=');
+
+@$core.Deprecated('Use eAMV31026Descriptor instead')
+const EAMV31026$json = {
+  '1': 'EAMV31026',
+  '2': [
+    {'1': 'eamvt31070', '3': 1, '4': 1, '5': 9, '10': 'eamvt31070'},
+    {'1': 'eamvt31071', '3': 2, '4': 1, '5': 9, '10': 'eamvt31071'},
+    {'1': 'eamvt31072', '3': 3, '4': 1, '5': 9, '10': 'eamvt31072'},
+    {'1': 'eamvt31073', '3': 4, '4': 1, '5': 9, '10': 'eamvt31073'},
+    {'1': 'eamvt31074', '3': 5, '4': 1, '5': 9, '10': 'eamvt31074'},
+    {'1': 'eamvt31075', '3': 6, '4': 1, '5': 9, '10': 'eamvt31075'},
+    {'1': 'eamvt31076', '3': 7, '4': 1, '5': 9, '10': 'eamvt31076'},
+    {'1': 'eamvt31077', '3': 8, '4': 1, '5': 9, '10': 'eamvt31077'},
+  ],
+};
+
+/// Descriptor for `EAMV31026`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV31026Descriptor = $convert.base64Decode(
+    'CglFQU1WMzEwMjYSHgoKZWFtdnQzMTA3MBgBIAEoCVIKZWFtdnQzMTA3MBIeCgplYW12dDMxMD'
+    'cxGAIgASgJUgplYW12dDMxMDcxEh4KCmVhbXZ0MzEwNzIYAyABKAlSCmVhbXZ0MzEwNzISHgoK'
+    'ZWFtdnQzMTA3MxgEIAEoCVIKZWFtdnQzMTA3MxIeCgplYW12dDMxMDc0GAUgASgJUgplYW12dD'
+    'MxMDc0Eh4KCmVhbXZ0MzEwNzUYBiABKAlSCmVhbXZ0MzEwNzUSHgoKZWFtdnQzMTA3NhgHIAEo'
+    'CVIKZWFtdnQzMTA3NhIeCgplYW12dDMxMDc3GAggASgJUgplYW12dDMxMDc3');
