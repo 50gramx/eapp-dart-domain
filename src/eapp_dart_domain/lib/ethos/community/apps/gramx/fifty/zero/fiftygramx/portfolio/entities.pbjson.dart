@@ -306,6 +306,22 @@ const EAMV27021$json = {
       '10': 'eamvt27049'
     },
     {'1': 'eamvt27050', '3': 7, '4': 1, '5': 9, '10': 'eamvt27050'},
+    {
+      '1': 'eamvt28710',
+      '3': 8,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.ListValue',
+      '10': 'eamvt28710'
+    },
+    {
+      '1': 'eamvt28711',
+      '3': 9,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.ListValue',
+      '10': 'eamvt28711'
+    },
   ],
 };
 
@@ -317,7 +333,9 @@ final $typed_data.Uint8List eAMV27021Descriptor = $convert.base64Decode(
     '5MaXN0VmFsdWVSCmVhbXZ0MjcwNDYSHgoKZWFtdnQyNzA0NxgEIAEoCVIKZWFtdnQyNzA0NxI3'
     'CgplYW12dDI3MDQ4GAUgASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdFIKZWFtdnQyNzA0OB'
     'I6CgplYW12dDI3MDQ5GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZVIKZWFtdnQy'
-    'NzA0ORIeCgplYW12dDI3MDUwGAcgASgJUgplYW12dDI3MDUw');
+    'NzA0ORIeCgplYW12dDI3MDUwGAcgASgJUgplYW12dDI3MDUwEjoKCmVhbXZ0Mjg3MTAYCCABKA'
+    'syGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlUgplYW12dDI4NzEwEjoKCmVhbXZ0Mjg3MTEY'
+    'CSABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlUgplYW12dDI4NzEx');
 
 @$core.Deprecated('Use eAMV27022Descriptor instead')
 const EAMV27022$json = {
@@ -5932,6 +5950,7 @@ const EAMV27301$json = {
     {'1': 'eamvt28173', '3': 3, '4': 1, '5': 9, '10': 'eamvt28173'},
     {'1': 'eamvt28174', '3': 4, '4': 1, '5': 9, '10': 'eamvt28174'},
     {'1': 'eamvt28175', '3': 5, '4': 1, '5': 9, '10': 'eamvt28175'},
+    {'1': 'eamvt28712', '3': 6, '4': 1, '5': 9, '10': 'eamvt28712'},
   ],
 };
 
@@ -5940,7 +5959,7 @@ final $typed_data.Uint8List eAMV27301Descriptor = $convert.base64Decode(
     'CglFQU1WMjczMDESHgoKZWFtdnQyODE3MRgBIAEoCVIKZWFtdnQyODE3MRIeCgplYW12dDI4MT'
     'cyGAIgASgJUgplYW12dDI4MTcyEh4KCmVhbXZ0MjgxNzMYAyABKAlSCmVhbXZ0MjgxNzMSHgoK'
     'ZWFtdnQyODE3NBgEIAEoCVIKZWFtdnQyODE3NBIeCgplYW12dDI4MTc1GAUgASgJUgplYW12dD'
-    'I4MTc1');
+    'I4MTc1Eh4KCmVhbXZ0Mjg3MTIYBiABKAlSCmVhbXZ0Mjg3MTI=');
 
 @$core.Deprecated('Use eAMV27302Descriptor instead')
 const EAMV27302$json = {
@@ -8195,3 +8214,262 @@ const EAMV27406$json = {
 final $typed_data.Uint8List eAMV27406Descriptor = $convert.base64Decode(
     'CglFQU1WMjc0MDYSHgoKZWFtdnQyODY2MRgBIAEoCVIKZWFtdnQyODY2MRIeCgplYW12dDI4Nj'
     'YyGAIgASgJUgplYW12dDI4NjYyEh4KCmVhbXZ0Mjg2NjMYAyABKAlSCmVhbXZ0Mjg2NjM=');
+
+@$core.Deprecated('Use eAMV27420Descriptor instead')
+const EAMV27420$json = {
+  '1': 'EAMV27420',
+  '2': [
+    {'1': 'eamvt28588', '3': 1, '4': 1, '5': 9, '10': 'eamvt28588'},
+    {'1': 'eamvt28589', '3': 2, '4': 1, '5': 9, '10': 'eamvt28589'},
+    {'1': 'eamvt28590', '3': 3, '4': 1, '5': 9, '10': 'eamvt28590'},
+  ],
+};
+
+/// Descriptor for `EAMV27420`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27420Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MjASHgoKZWFtdnQyODU4OBgBIAEoCVIKZWFtdnQyODU4OBIeCgplYW12dDI4NT'
+    'g5GAIgASgJUgplYW12dDI4NTg5Eh4KCmVhbXZ0Mjg1OTAYAyABKAlSCmVhbXZ0Mjg1OTA=');
+
+@$core.Deprecated('Use eAMV27423Descriptor instead')
+const EAMV27423$json = {
+  '1': 'EAMV27423',
+  '2': [
+    {
+      '1': 'eamvt28670',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27422',
+      '10': 'eamvt28670'
+    },
+    {'1': 'eamvt28671', '3': 2, '4': 1, '5': 9, '10': 'eamvt28671'},
+    {
+      '1': 'eamvt28672',
+      '3': 3,
+      '4': 3,
+      '5': 11,
+      '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27421',
+      '10': 'eamvt28672'
+    },
+  ],
+};
+
+/// Descriptor for `EAMV27423`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27423Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MjMSXwoKZWFtdnQyODY3MBgBIAMoCzI/LmNvbW11bml0eS5hcHBzLmdyYW14Lm'
+    'ZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3NDIyUgplYW12dDI4NjcwEh4K'
+    'CmVhbXZ0Mjg2NzEYAiABKAlSCmVhbXZ0Mjg2NzESXwoKZWFtdnQyODY3MhgDIAMoCzI/LmNvbW'
+    '11bml0eS5hcHBzLmdyYW14LmZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3'
+    'NDIxUgplYW12dDI4Njcy');
+
+@$core.Deprecated('Use eAMV27422Descriptor instead')
+const EAMV27422$json = {
+  '1': 'EAMV27422',
+  '2': [
+    {'1': 'eamvt28597', '3': 1, '4': 1, '5': 9, '10': 'eamvt28597'},
+    {'1': 'eamvt28598', '3': 2, '4': 1, '5': 9, '10': 'eamvt28598'},
+    {'1': 'eamvt28599', '3': 3, '4': 1, '5': 9, '10': 'eamvt28599'},
+    {'1': 'eamvt28668', '3': 4, '4': 3, '5': 9, '10': 'eamvt28668'},
+    {
+      '1': 'eamvt28669',
+      '3': 5,
+      '4': 3,
+      '5': 11,
+      '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27421',
+      '10': 'eamvt28669'
+    },
+  ],
+};
+
+/// Descriptor for `EAMV27422`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27422Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MjISHgoKZWFtdnQyODU5NxgBIAEoCVIKZWFtdnQyODU5NxIeCgplYW12dDI4NT'
+    'k4GAIgASgJUgplYW12dDI4NTk4Eh4KCmVhbXZ0Mjg1OTkYAyABKAlSCmVhbXZ0Mjg1OTkSHgoK'
+    'ZWFtdnQyODY2OBgEIAMoCVIKZWFtdnQyODY2OBJfCgplYW12dDI4NjY5GAUgAygLMj8uY29tbX'
+    'VuaXR5LmFwcHMuZ3JhbXguZmlmdHkuemVyby5maWZ0eWdyYW14LnBvcnRmb2xpby5FQU1WMjc0'
+    'MjFSCmVhbXZ0Mjg2Njk=');
+
+@$core.Deprecated('Use eAMV27421Descriptor instead')
+const EAMV27421$json = {
+  '1': 'EAMV27421',
+  '2': [
+    {'1': 'eamvt28591', '3': 1, '4': 1, '5': 9, '10': 'eamvt28591'},
+    {'1': 'eamvt28592', '3': 2, '4': 1, '5': 9, '10': 'eamvt28592'},
+    {'1': 'eamvt28593', '3': 3, '4': 1, '5': 9, '10': 'eamvt28593'},
+    {'1': 'eamvt28594', '3': 4, '4': 1, '5': 9, '10': 'eamvt28594'},
+    {'1': 'eamvt28595', '3': 5, '4': 1, '5': 9, '10': 'eamvt28595'},
+    {'1': 'eamvt28596', '3': 6, '4': 1, '5': 9, '10': 'eamvt28596'},
+  ],
+};
+
+/// Descriptor for `EAMV27421`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27421Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MjESHgoKZWFtdnQyODU5MRgBIAEoCVIKZWFtdnQyODU5MRIeCgplYW12dDI4NT'
+    'kyGAIgASgJUgplYW12dDI4NTkyEh4KCmVhbXZ0Mjg1OTMYAyABKAlSCmVhbXZ0Mjg1OTMSHgoK'
+    'ZWFtdnQyODU5NBgEIAEoCVIKZWFtdnQyODU5NBIeCgplYW12dDI4NTk1GAUgASgJUgplYW12dD'
+    'I4NTk1Eh4KCmVhbXZ0Mjg1OTYYBiABKAlSCmVhbXZ0Mjg1OTY=');
+
+@$core.Deprecated('Use eAMV27424Descriptor instead')
+const EAMV27424$json = {
+  '1': 'EAMV27424',
+  '2': [
+    {'1': 'eamvt28673', '3': 1, '4': 1, '5': 9, '10': 'eamvt28673'},
+    {'1': 'eamvt28674', '3': 2, '4': 1, '5': 9, '10': 'eamvt28674'},
+    {'1': 'eamvt28675', '3': 3, '4': 1, '5': 9, '10': 'eamvt28675'},
+  ],
+};
+
+/// Descriptor for `EAMV27424`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27424Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MjQSHgoKZWFtdnQyODY3MxgBIAEoCVIKZWFtdnQyODY3MxIeCgplYW12dDI4Nj'
+    'c0GAIgASgJUgplYW12dDI4Njc0Eh4KCmVhbXZ0Mjg2NzUYAyABKAlSCmVhbXZ0Mjg2NzU=');
+
+@$core.Deprecated('Use eAMV27426Descriptor instead')
+const EAMV27426$json = {
+  '1': 'EAMV27426',
+  '2': [
+    {
+      '1': 'eamvt28680',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27425',
+      '10': 'eamvt28680'
+    },
+    {'1': 'eamvt28681', '3': 2, '4': 1, '5': 9, '10': 'eamvt28681'},
+  ],
+};
+
+/// Descriptor for `EAMV27426`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27426Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MjYSXwoKZWFtdnQyODY4MBgBIAEoCzI/LmNvbW11bml0eS5hcHBzLmdyYW14Lm'
+    'ZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3NDI1UgplYW12dDI4NjgwEh4K'
+    'CmVhbXZ0Mjg2ODEYAiABKAlSCmVhbXZ0Mjg2ODE=');
+
+@$core.Deprecated('Use eAMV27425Descriptor instead')
+const EAMV27425$json = {
+  '1': 'EAMV27425',
+  '2': [
+    {'1': 'eamvt28676', '3': 1, '4': 1, '5': 9, '10': 'eamvt28676'},
+    {'1': 'eamvt28677', '3': 2, '4': 1, '5': 9, '10': 'eamvt28677'},
+    {'1': 'eamvt28678', '3': 3, '4': 1, '5': 9, '10': 'eamvt28678'},
+    {'1': 'eamvt28679', '3': 4, '4': 3, '5': 9, '10': 'eamvt28679'},
+  ],
+};
+
+/// Descriptor for `EAMV27425`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27425Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MjUSHgoKZWFtdnQyODY3NhgBIAEoCVIKZWFtdnQyODY3NhIeCgplYW12dDI4Nj'
+    'c3GAIgASgJUgplYW12dDI4Njc3Eh4KCmVhbXZ0Mjg2NzgYAyABKAlSCmVhbXZ0Mjg2NzgSHgoK'
+    'ZWFtdnQyODY3ORgEIAMoCVIKZWFtdnQyODY3OQ==');
+
+@$core.Deprecated('Use eAMV27427Descriptor instead')
+const EAMV27427$json = {
+  '1': 'EAMV27427',
+  '2': [
+    {'1': 'eamvt28682', '3': 1, '4': 1, '5': 9, '10': 'eamvt28682'},
+    {'1': 'eamvt28683', '3': 2, '4': 1, '5': 9, '10': 'eamvt28683'},
+    {'1': 'eamvt28684', '3': 3, '4': 1, '5': 9, '10': 'eamvt28684'},
+    {'1': 'eamvt28685', '3': 4, '4': 1, '5': 9, '10': 'eamvt28685'},
+  ],
+};
+
+/// Descriptor for `EAMV27427`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27427Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MjcSHgoKZWFtdnQyODY4MhgBIAEoCVIKZWFtdnQyODY4MhIeCgplYW12dDI4Nj'
+    'gzGAIgASgJUgplYW12dDI4NjgzEh4KCmVhbXZ0Mjg2ODQYAyABKAlSCmVhbXZ0Mjg2ODQSHgoK'
+    'ZWFtdnQyODY4NRgEIAEoCVIKZWFtdnQyODY4NQ==');
+
+@$core.Deprecated('Use eAMV27429Descriptor instead')
+const EAMV27429$json = {
+  '1': 'EAMV27429',
+  '2': [
+    {
+      '1': 'eamvt28690',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27428',
+      '10': 'eamvt28690'
+    },
+    {'1': 'eamvt28691', '3': 2, '4': 1, '5': 9, '10': 'eamvt28691'},
+  ],
+};
+
+/// Descriptor for `EAMV27429`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27429Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MjkSXwoKZWFtdnQyODY5MBgBIAEoCzI/LmNvbW11bml0eS5hcHBzLmdyYW14Lm'
+    'ZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3NDI4UgplYW12dDI4NjkwEh4K'
+    'CmVhbXZ0Mjg2OTEYAiABKAlSCmVhbXZ0Mjg2OTE=');
+
+@$core.Deprecated('Use eAMV27428Descriptor instead')
+const EAMV27428$json = {
+  '1': 'EAMV27428',
+  '2': [
+    {'1': 'eamvt28686', '3': 1, '4': 1, '5': 9, '10': 'eamvt28686'},
+    {'1': 'eamvt28687', '3': 2, '4': 1, '5': 9, '10': 'eamvt28687'},
+    {'1': 'eamvt28688', '3': 3, '4': 3, '5': 9, '10': 'eamvt28688'},
+    {'1': 'eamvt28689', '3': 4, '4': 3, '5': 9, '10': 'eamvt28689'},
+  ],
+};
+
+/// Descriptor for `EAMV27428`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27428Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MjgSHgoKZWFtdnQyODY4NhgBIAEoCVIKZWFtdnQyODY4NhIeCgplYW12dDI4Nj'
+    'g3GAIgASgJUgplYW12dDI4Njg3Eh4KCmVhbXZ0Mjg2ODgYAyADKAlSCmVhbXZ0Mjg2ODgSHgoK'
+    'ZWFtdnQyODY4ORgEIAMoCVIKZWFtdnQyODY4OQ==');
+
+@$core.Deprecated('Use eAMV27430Descriptor instead')
+const EAMV27430$json = {
+  '1': 'EAMV27430',
+  '2': [
+    {'1': 'eamvt28692', '3': 1, '4': 1, '5': 9, '10': 'eamvt28692'},
+  ],
+};
+
+/// Descriptor for `EAMV27430`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27430Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MzASHgoKZWFtdnQyODY5MhgBIAEoCVIKZWFtdnQyODY5Mg==');
+
+@$core.Deprecated('Use eAMV27432Descriptor instead')
+const EAMV27432$json = {
+  '1': 'EAMV27432',
+  '2': [
+    {
+      '1': 'eamvt28701',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27431',
+      '10': 'eamvt28701'
+    },
+  ],
+};
+
+/// Descriptor for `EAMV27432`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27432Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MzISXwoKZWFtdnQyODcwMRgBIAMoCzI/LmNvbW11bml0eS5hcHBzLmdyYW14Lm'
+    'ZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3NDMxUgplYW12dDI4NzAx');
+
+@$core.Deprecated('Use eAMV27431Descriptor instead')
+const EAMV27431$json = {
+  '1': 'EAMV27431',
+  '2': [
+    {'1': 'eamvt28693', '3': 1, '4': 1, '5': 9, '10': 'eamvt28693'},
+    {'1': 'eamvt28694', '3': 2, '4': 1, '5': 9, '10': 'eamvt28694'},
+    {'1': 'eamvt28695', '3': 3, '4': 1, '5': 9, '10': 'eamvt28695'},
+    {'1': 'eamvt28696', '3': 4, '4': 1, '5': 9, '10': 'eamvt28696'},
+    {'1': 'eamvt28697', '3': 5, '4': 1, '5': 9, '10': 'eamvt28697'},
+    {'1': 'eamvt28698', '3': 6, '4': 1, '5': 9, '10': 'eamvt28698'},
+    {'1': 'eamvt28699', '3': 7, '4': 1, '5': 9, '10': 'eamvt28699'},
+    {'1': 'eamvt28700', '3': 8, '4': 1, '5': 9, '10': 'eamvt28700'},
+  ],
+};
+
+/// Descriptor for `EAMV27431`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV27431Descriptor = $convert.base64Decode(
+    'CglFQU1WMjc0MzESHgoKZWFtdnQyODY5MxgBIAEoCVIKZWFtdnQyODY5MxIeCgplYW12dDI4Nj'
+    'k0GAIgASgJUgplYW12dDI4Njk0Eh4KCmVhbXZ0Mjg2OTUYAyABKAlSCmVhbXZ0Mjg2OTUSHgoK'
+    'ZWFtdnQyODY5NhgEIAEoCVIKZWFtdnQyODY5NhIeCgplYW12dDI4Njk3GAUgASgJUgplYW12dD'
+    'I4Njk3Eh4KCmVhbXZ0Mjg2OTgYBiABKAlSCmVhbXZ0Mjg2OTgSHgoKZWFtdnQyODY5ORgHIAEo'
+    'CVIKZWFtdnQyODY5ORIeCgplYW12dDI4NzAwGAggASgJUgplYW12dDI4NzAw');

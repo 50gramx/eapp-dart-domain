@@ -1155,6 +1155,8 @@ class EAMV27021 extends $pb.GeneratedMessage {
     $0.Struct? eamvt27048,
     $0.ListValue? eamvt27049,
     $core.String? eamvt27050,
+    $0.ListValue? eamvt28710,
+    $0.ListValue? eamvt28711,
   }) {
     final result = EAMV27021._();
     if (eamvt27044 != null) result.eamvt27044 = eamvt27044;
@@ -1164,6 +1166,8 @@ class EAMV27021 extends $pb.GeneratedMessage {
     if (eamvt27048 != null) result.eamvt27048 = eamvt27048;
     if (eamvt27049 != null) result.eamvt27049 = eamvt27049;
     if (eamvt27050 != null) result.eamvt27050 = eamvt27050;
+    if (eamvt28710 != null) result.eamvt28710 = eamvt28710;
+    if (eamvt28711 != null) result.eamvt28711 = eamvt28711;
     return result;
   }
 
@@ -1194,6 +1198,10 @@ class EAMV27021 extends $pb.GeneratedMessage {
     ..aOM<$0.ListValue>(6, _omitFieldNames ? '' : 'eamvt27049',
         subBuilder: $0.ListValue.$_createMessage)
     ..aOS(7, _omitFieldNames ? '' : 'eamvt27050')
+    ..aOM<$0.ListValue>(8, _omitFieldNames ? '' : 'eamvt28710',
+        subBuilder: $0.ListValue.$_createMessage)
+    ..aOM<$0.ListValue>(9, _omitFieldNames ? '' : 'eamvt28711',
+        subBuilder: $0.ListValue.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1288,6 +1296,28 @@ class EAMV27021 extends $pb.GeneratedMessage {
   $core.bool hasEamvt27050() => $_has(6);
   @$pb.TagNumber(7)
   void clearEamvt27050() => $_clearField(7);
+
+  @$pb.TagNumber(8)
+  $0.ListValue get eamvt28710 => $_getN(7);
+  @$pb.TagNumber(8)
+  set eamvt28710($0.ListValue value) => $_setField(8, value);
+  @$pb.TagNumber(8)
+  $core.bool hasEamvt28710() => $_has(7);
+  @$pb.TagNumber(8)
+  void clearEamvt28710() => $_clearField(8);
+  @$pb.TagNumber(8)
+  $0.ListValue ensureEamvt28710() => $_ensure(7);
+
+  @$pb.TagNumber(9)
+  $0.ListValue get eamvt28711 => $_getN(8);
+  @$pb.TagNumber(9)
+  set eamvt28711($0.ListValue value) => $_setField(9, value);
+  @$pb.TagNumber(9)
+  $core.bool hasEamvt28711() => $_has(8);
+  @$pb.TagNumber(9)
+  void clearEamvt28711() => $_clearField(9);
+  @$pb.TagNumber(9)
+  $0.ListValue ensureEamvt28711() => $_ensure(8);
 }
 
 class EAMV27022 extends $pb.GeneratedMessage {
@@ -26502,6 +26532,7 @@ class EAMV27301 extends $pb.GeneratedMessage {
     $core.String? eamvt28173,
     $core.String? eamvt28174,
     $core.String? eamvt28175,
+    $core.String? eamvt28712,
   }) {
     final result = EAMV27301._();
     if (eamvt28171 != null) result.eamvt28171 = eamvt28171;
@@ -26509,6 +26540,7 @@ class EAMV27301 extends $pb.GeneratedMessage {
     if (eamvt28173 != null) result.eamvt28173 = eamvt28173;
     if (eamvt28174 != null) result.eamvt28174 = eamvt28174;
     if (eamvt28175 != null) result.eamvt28175 = eamvt28175;
+    if (eamvt28712 != null) result.eamvt28712 = eamvt28712;
     return result;
   }
 
@@ -26532,6 +26564,7 @@ class EAMV27301 extends $pb.GeneratedMessage {
     ..aOS(3, _omitFieldNames ? '' : 'eamvt28173')
     ..aOS(4, _omitFieldNames ? '' : 'eamvt28174')
     ..aOS(5, _omitFieldNames ? '' : 'eamvt28175')
+    ..aOS(6, _omitFieldNames ? '' : 'eamvt28712')
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -26598,6 +26631,15 @@ class EAMV27301 extends $pb.GeneratedMessage {
   $core.bool hasEamvt28175() => $_has(4);
   @$pb.TagNumber(5)
   void clearEamvt28175() => $_clearField(5);
+
+  @$pb.TagNumber(6)
+  $core.String get eamvt28712 => $_getSZ(5);
+  @$pb.TagNumber(6)
+  set eamvt28712($core.String value) => $_setString(5, value);
+  @$pb.TagNumber(6)
+  $core.bool hasEamvt28712() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearEamvt28712() => $_clearField(6);
 }
 
 class EAMV27302 extends $pb.GeneratedMessage {
@@ -36531,6 +36573,1105 @@ class EAMV27406 extends $pb.GeneratedMessage {
   $core.bool hasEamvt28663() => $_has(2);
   @$pb.TagNumber(3)
   void clearEamvt28663() => $_clearField(3);
+}
+
+class EAMV27420 extends $pb.GeneratedMessage {
+  factory EAMV27420({
+    $core.String? eamvt28588,
+    $core.String? eamvt28589,
+    $core.String? eamvt28590,
+  }) {
+    final result = EAMV27420._();
+    if (eamvt28588 != null) result.eamvt28588 = eamvt28588;
+    if (eamvt28589 != null) result.eamvt28589 = eamvt28589;
+    if (eamvt28590 != null) result.eamvt28590 = eamvt28590;
+    return result;
+  }
+
+  EAMV27420._();
+
+  factory EAMV27420.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27420()..mergeFromBuffer(data, registry);
+  factory EAMV27420.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27420()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27420',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27420.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'eamvt28588')
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt28589')
+    ..aOS(3, _omitFieldNames ? '' : 'eamvt28590')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27420 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27420 copyWith(void Function(EAMV27420) updates) =>
+      super.copyWith((message) => updates(message as EAMV27420)) as EAMV27420;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27420() / EAMV27420.new instead')
+  static EAMV27420 create() => EAMV27420._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27420._();
+  @$core.override
+  EAMV27420 createEmptyInstance() => EAMV27420._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27420 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27420>(EAMV27420.$_createMessage);
+  static EAMV27420? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get eamvt28588 => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set eamvt28588($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasEamvt28588() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearEamvt28588() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt28589 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt28589($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt28589() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt28589() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $core.String get eamvt28590 => $_getSZ(2);
+  @$pb.TagNumber(3)
+  set eamvt28590($core.String value) => $_setString(2, value);
+  @$pb.TagNumber(3)
+  $core.bool hasEamvt28590() => $_has(2);
+  @$pb.TagNumber(3)
+  void clearEamvt28590() => $_clearField(3);
+}
+
+class EAMV27423 extends $pb.GeneratedMessage {
+  factory EAMV27423({
+    $core.Iterable<EAMV27422>? eamvt28670,
+    $core.String? eamvt28671,
+    $core.Iterable<EAMV27421>? eamvt28672,
+  }) {
+    final result = EAMV27423._();
+    if (eamvt28670 != null) result.eamvt28670.addAll(eamvt28670);
+    if (eamvt28671 != null) result.eamvt28671 = eamvt28671;
+    if (eamvt28672 != null) result.eamvt28672.addAll(eamvt28672);
+    return result;
+  }
+
+  EAMV27423._();
+
+  factory EAMV27423.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27423()..mergeFromBuffer(data, registry);
+  factory EAMV27423.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27423()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27423',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27423.$_createMessage)
+    ..pPM<EAMV27422>(1, _omitFieldNames ? '' : 'eamvt28670',
+        subBuilder: EAMV27422.$_createMessage)
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt28671')
+    ..pPM<EAMV27421>(3, _omitFieldNames ? '' : 'eamvt28672',
+        subBuilder: EAMV27421.$_createMessage)
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27423 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27423 copyWith(void Function(EAMV27423) updates) =>
+      super.copyWith((message) => updates(message as EAMV27423)) as EAMV27423;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27423() / EAMV27423.new instead')
+  static EAMV27423 create() => EAMV27423._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27423._();
+  @$core.override
+  EAMV27423 createEmptyInstance() => EAMV27423._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27423 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27423>(EAMV27423.$_createMessage);
+  static EAMV27423? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $pb.PbList<EAMV27422> get eamvt28670 => $_getList(0);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt28671 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt28671($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt28671() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt28671() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $pb.PbList<EAMV27421> get eamvt28672 => $_getList(2);
+}
+
+class EAMV27422 extends $pb.GeneratedMessage {
+  factory EAMV27422({
+    $core.String? eamvt28597,
+    $core.String? eamvt28598,
+    $core.String? eamvt28599,
+    $core.Iterable<$core.String>? eamvt28668,
+    $core.Iterable<EAMV27421>? eamvt28669,
+  }) {
+    final result = EAMV27422._();
+    if (eamvt28597 != null) result.eamvt28597 = eamvt28597;
+    if (eamvt28598 != null) result.eamvt28598 = eamvt28598;
+    if (eamvt28599 != null) result.eamvt28599 = eamvt28599;
+    if (eamvt28668 != null) result.eamvt28668.addAll(eamvt28668);
+    if (eamvt28669 != null) result.eamvt28669.addAll(eamvt28669);
+    return result;
+  }
+
+  EAMV27422._();
+
+  factory EAMV27422.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27422()..mergeFromBuffer(data, registry);
+  factory EAMV27422.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27422()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27422',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27422.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'eamvt28597')
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt28598')
+    ..aOS(3, _omitFieldNames ? '' : 'eamvt28599')
+    ..pPS(4, _omitFieldNames ? '' : 'eamvt28668')
+    ..pPM<EAMV27421>(5, _omitFieldNames ? '' : 'eamvt28669',
+        subBuilder: EAMV27421.$_createMessage)
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27422 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27422 copyWith(void Function(EAMV27422) updates) =>
+      super.copyWith((message) => updates(message as EAMV27422)) as EAMV27422;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27422() / EAMV27422.new instead')
+  static EAMV27422 create() => EAMV27422._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27422._();
+  @$core.override
+  EAMV27422 createEmptyInstance() => EAMV27422._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27422 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27422>(EAMV27422.$_createMessage);
+  static EAMV27422? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get eamvt28597 => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set eamvt28597($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasEamvt28597() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearEamvt28597() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt28598 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt28598($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt28598() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt28598() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $core.String get eamvt28599 => $_getSZ(2);
+  @$pb.TagNumber(3)
+  set eamvt28599($core.String value) => $_setString(2, value);
+  @$pb.TagNumber(3)
+  $core.bool hasEamvt28599() => $_has(2);
+  @$pb.TagNumber(3)
+  void clearEamvt28599() => $_clearField(3);
+
+  @$pb.TagNumber(4)
+  $pb.PbList<$core.String> get eamvt28668 => $_getList(3);
+
+  @$pb.TagNumber(5)
+  $pb.PbList<EAMV27421> get eamvt28669 => $_getList(4);
+}
+
+class EAMV27421 extends $pb.GeneratedMessage {
+  factory EAMV27421({
+    $core.String? eamvt28591,
+    $core.String? eamvt28592,
+    $core.String? eamvt28593,
+    $core.String? eamvt28594,
+    $core.String? eamvt28595,
+    $core.String? eamvt28596,
+  }) {
+    final result = EAMV27421._();
+    if (eamvt28591 != null) result.eamvt28591 = eamvt28591;
+    if (eamvt28592 != null) result.eamvt28592 = eamvt28592;
+    if (eamvt28593 != null) result.eamvt28593 = eamvt28593;
+    if (eamvt28594 != null) result.eamvt28594 = eamvt28594;
+    if (eamvt28595 != null) result.eamvt28595 = eamvt28595;
+    if (eamvt28596 != null) result.eamvt28596 = eamvt28596;
+    return result;
+  }
+
+  EAMV27421._();
+
+  factory EAMV27421.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27421()..mergeFromBuffer(data, registry);
+  factory EAMV27421.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27421()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27421',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27421.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'eamvt28591')
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt28592')
+    ..aOS(3, _omitFieldNames ? '' : 'eamvt28593')
+    ..aOS(4, _omitFieldNames ? '' : 'eamvt28594')
+    ..aOS(5, _omitFieldNames ? '' : 'eamvt28595')
+    ..aOS(6, _omitFieldNames ? '' : 'eamvt28596')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27421 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27421 copyWith(void Function(EAMV27421) updates) =>
+      super.copyWith((message) => updates(message as EAMV27421)) as EAMV27421;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27421() / EAMV27421.new instead')
+  static EAMV27421 create() => EAMV27421._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27421._();
+  @$core.override
+  EAMV27421 createEmptyInstance() => EAMV27421._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27421 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27421>(EAMV27421.$_createMessage);
+  static EAMV27421? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get eamvt28591 => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set eamvt28591($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasEamvt28591() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearEamvt28591() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt28592 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt28592($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt28592() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt28592() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $core.String get eamvt28593 => $_getSZ(2);
+  @$pb.TagNumber(3)
+  set eamvt28593($core.String value) => $_setString(2, value);
+  @$pb.TagNumber(3)
+  $core.bool hasEamvt28593() => $_has(2);
+  @$pb.TagNumber(3)
+  void clearEamvt28593() => $_clearField(3);
+
+  @$pb.TagNumber(4)
+  $core.String get eamvt28594 => $_getSZ(3);
+  @$pb.TagNumber(4)
+  set eamvt28594($core.String value) => $_setString(3, value);
+  @$pb.TagNumber(4)
+  $core.bool hasEamvt28594() => $_has(3);
+  @$pb.TagNumber(4)
+  void clearEamvt28594() => $_clearField(4);
+
+  @$pb.TagNumber(5)
+  $core.String get eamvt28595 => $_getSZ(4);
+  @$pb.TagNumber(5)
+  set eamvt28595($core.String value) => $_setString(4, value);
+  @$pb.TagNumber(5)
+  $core.bool hasEamvt28595() => $_has(4);
+  @$pb.TagNumber(5)
+  void clearEamvt28595() => $_clearField(5);
+
+  @$pb.TagNumber(6)
+  $core.String get eamvt28596 => $_getSZ(5);
+  @$pb.TagNumber(6)
+  set eamvt28596($core.String value) => $_setString(5, value);
+  @$pb.TagNumber(6)
+  $core.bool hasEamvt28596() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearEamvt28596() => $_clearField(6);
+}
+
+class EAMV27424 extends $pb.GeneratedMessage {
+  factory EAMV27424({
+    $core.String? eamvt28673,
+    $core.String? eamvt28674,
+    $core.String? eamvt28675,
+  }) {
+    final result = EAMV27424._();
+    if (eamvt28673 != null) result.eamvt28673 = eamvt28673;
+    if (eamvt28674 != null) result.eamvt28674 = eamvt28674;
+    if (eamvt28675 != null) result.eamvt28675 = eamvt28675;
+    return result;
+  }
+
+  EAMV27424._();
+
+  factory EAMV27424.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27424()..mergeFromBuffer(data, registry);
+  factory EAMV27424.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27424()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27424',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27424.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'eamvt28673')
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt28674')
+    ..aOS(3, _omitFieldNames ? '' : 'eamvt28675')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27424 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27424 copyWith(void Function(EAMV27424) updates) =>
+      super.copyWith((message) => updates(message as EAMV27424)) as EAMV27424;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27424() / EAMV27424.new instead')
+  static EAMV27424 create() => EAMV27424._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27424._();
+  @$core.override
+  EAMV27424 createEmptyInstance() => EAMV27424._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27424 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27424>(EAMV27424.$_createMessage);
+  static EAMV27424? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get eamvt28673 => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set eamvt28673($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasEamvt28673() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearEamvt28673() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt28674 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt28674($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt28674() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt28674() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $core.String get eamvt28675 => $_getSZ(2);
+  @$pb.TagNumber(3)
+  set eamvt28675($core.String value) => $_setString(2, value);
+  @$pb.TagNumber(3)
+  $core.bool hasEamvt28675() => $_has(2);
+  @$pb.TagNumber(3)
+  void clearEamvt28675() => $_clearField(3);
+}
+
+class EAMV27426 extends $pb.GeneratedMessage {
+  factory EAMV27426({
+    EAMV27425? eamvt28680,
+    $core.String? eamvt28681,
+  }) {
+    final result = EAMV27426._();
+    if (eamvt28680 != null) result.eamvt28680 = eamvt28680;
+    if (eamvt28681 != null) result.eamvt28681 = eamvt28681;
+    return result;
+  }
+
+  EAMV27426._();
+
+  factory EAMV27426.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27426()..mergeFromBuffer(data, registry);
+  factory EAMV27426.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27426()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27426',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27426.$_createMessage)
+    ..aOM<EAMV27425>(1, _omitFieldNames ? '' : 'eamvt28680',
+        subBuilder: EAMV27425.$_createMessage)
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt28681')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27426 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27426 copyWith(void Function(EAMV27426) updates) =>
+      super.copyWith((message) => updates(message as EAMV27426)) as EAMV27426;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27426() / EAMV27426.new instead')
+  static EAMV27426 create() => EAMV27426._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27426._();
+  @$core.override
+  EAMV27426 createEmptyInstance() => EAMV27426._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27426 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27426>(EAMV27426.$_createMessage);
+  static EAMV27426? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  EAMV27425 get eamvt28680 => $_getN(0);
+  @$pb.TagNumber(1)
+  set eamvt28680(EAMV27425 value) => $_setField(1, value);
+  @$pb.TagNumber(1)
+  $core.bool hasEamvt28680() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearEamvt28680() => $_clearField(1);
+  @$pb.TagNumber(1)
+  EAMV27425 ensureEamvt28680() => $_ensure(0);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt28681 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt28681($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt28681() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt28681() => $_clearField(2);
+}
+
+class EAMV27425 extends $pb.GeneratedMessage {
+  factory EAMV27425({
+    $core.String? eamvt28676,
+    $core.String? eamvt28677,
+    $core.String? eamvt28678,
+    $core.Iterable<$core.String>? eamvt28679,
+  }) {
+    final result = EAMV27425._();
+    if (eamvt28676 != null) result.eamvt28676 = eamvt28676;
+    if (eamvt28677 != null) result.eamvt28677 = eamvt28677;
+    if (eamvt28678 != null) result.eamvt28678 = eamvt28678;
+    if (eamvt28679 != null) result.eamvt28679.addAll(eamvt28679);
+    return result;
+  }
+
+  EAMV27425._();
+
+  factory EAMV27425.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27425()..mergeFromBuffer(data, registry);
+  factory EAMV27425.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27425()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27425',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27425.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'eamvt28676')
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt28677')
+    ..aOS(3, _omitFieldNames ? '' : 'eamvt28678')
+    ..pPS(4, _omitFieldNames ? '' : 'eamvt28679')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27425 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27425 copyWith(void Function(EAMV27425) updates) =>
+      super.copyWith((message) => updates(message as EAMV27425)) as EAMV27425;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27425() / EAMV27425.new instead')
+  static EAMV27425 create() => EAMV27425._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27425._();
+  @$core.override
+  EAMV27425 createEmptyInstance() => EAMV27425._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27425 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27425>(EAMV27425.$_createMessage);
+  static EAMV27425? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get eamvt28676 => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set eamvt28676($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasEamvt28676() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearEamvt28676() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt28677 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt28677($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt28677() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt28677() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $core.String get eamvt28678 => $_getSZ(2);
+  @$pb.TagNumber(3)
+  set eamvt28678($core.String value) => $_setString(2, value);
+  @$pb.TagNumber(3)
+  $core.bool hasEamvt28678() => $_has(2);
+  @$pb.TagNumber(3)
+  void clearEamvt28678() => $_clearField(3);
+
+  @$pb.TagNumber(4)
+  $pb.PbList<$core.String> get eamvt28679 => $_getList(3);
+}
+
+class EAMV27427 extends $pb.GeneratedMessage {
+  factory EAMV27427({
+    $core.String? eamvt28682,
+    $core.String? eamvt28683,
+    $core.String? eamvt28684,
+    $core.String? eamvt28685,
+  }) {
+    final result = EAMV27427._();
+    if (eamvt28682 != null) result.eamvt28682 = eamvt28682;
+    if (eamvt28683 != null) result.eamvt28683 = eamvt28683;
+    if (eamvt28684 != null) result.eamvt28684 = eamvt28684;
+    if (eamvt28685 != null) result.eamvt28685 = eamvt28685;
+    return result;
+  }
+
+  EAMV27427._();
+
+  factory EAMV27427.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27427()..mergeFromBuffer(data, registry);
+  factory EAMV27427.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27427()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27427',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27427.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'eamvt28682')
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt28683')
+    ..aOS(3, _omitFieldNames ? '' : 'eamvt28684')
+    ..aOS(4, _omitFieldNames ? '' : 'eamvt28685')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27427 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27427 copyWith(void Function(EAMV27427) updates) =>
+      super.copyWith((message) => updates(message as EAMV27427)) as EAMV27427;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27427() / EAMV27427.new instead')
+  static EAMV27427 create() => EAMV27427._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27427._();
+  @$core.override
+  EAMV27427 createEmptyInstance() => EAMV27427._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27427 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27427>(EAMV27427.$_createMessage);
+  static EAMV27427? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get eamvt28682 => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set eamvt28682($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasEamvt28682() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearEamvt28682() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt28683 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt28683($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt28683() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt28683() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $core.String get eamvt28684 => $_getSZ(2);
+  @$pb.TagNumber(3)
+  set eamvt28684($core.String value) => $_setString(2, value);
+  @$pb.TagNumber(3)
+  $core.bool hasEamvt28684() => $_has(2);
+  @$pb.TagNumber(3)
+  void clearEamvt28684() => $_clearField(3);
+
+  @$pb.TagNumber(4)
+  $core.String get eamvt28685 => $_getSZ(3);
+  @$pb.TagNumber(4)
+  set eamvt28685($core.String value) => $_setString(3, value);
+  @$pb.TagNumber(4)
+  $core.bool hasEamvt28685() => $_has(3);
+  @$pb.TagNumber(4)
+  void clearEamvt28685() => $_clearField(4);
+}
+
+class EAMV27429 extends $pb.GeneratedMessage {
+  factory EAMV27429({
+    EAMV27428? eamvt28690,
+    $core.String? eamvt28691,
+  }) {
+    final result = EAMV27429._();
+    if (eamvt28690 != null) result.eamvt28690 = eamvt28690;
+    if (eamvt28691 != null) result.eamvt28691 = eamvt28691;
+    return result;
+  }
+
+  EAMV27429._();
+
+  factory EAMV27429.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27429()..mergeFromBuffer(data, registry);
+  factory EAMV27429.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27429()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27429',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27429.$_createMessage)
+    ..aOM<EAMV27428>(1, _omitFieldNames ? '' : 'eamvt28690',
+        subBuilder: EAMV27428.$_createMessage)
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt28691')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27429 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27429 copyWith(void Function(EAMV27429) updates) =>
+      super.copyWith((message) => updates(message as EAMV27429)) as EAMV27429;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27429() / EAMV27429.new instead')
+  static EAMV27429 create() => EAMV27429._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27429._();
+  @$core.override
+  EAMV27429 createEmptyInstance() => EAMV27429._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27429 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27429>(EAMV27429.$_createMessage);
+  static EAMV27429? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  EAMV27428 get eamvt28690 => $_getN(0);
+  @$pb.TagNumber(1)
+  set eamvt28690(EAMV27428 value) => $_setField(1, value);
+  @$pb.TagNumber(1)
+  $core.bool hasEamvt28690() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearEamvt28690() => $_clearField(1);
+  @$pb.TagNumber(1)
+  EAMV27428 ensureEamvt28690() => $_ensure(0);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt28691 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt28691($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt28691() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt28691() => $_clearField(2);
+}
+
+class EAMV27428 extends $pb.GeneratedMessage {
+  factory EAMV27428({
+    $core.String? eamvt28686,
+    $core.String? eamvt28687,
+    $core.Iterable<$core.String>? eamvt28688,
+    $core.Iterable<$core.String>? eamvt28689,
+  }) {
+    final result = EAMV27428._();
+    if (eamvt28686 != null) result.eamvt28686 = eamvt28686;
+    if (eamvt28687 != null) result.eamvt28687 = eamvt28687;
+    if (eamvt28688 != null) result.eamvt28688.addAll(eamvt28688);
+    if (eamvt28689 != null) result.eamvt28689.addAll(eamvt28689);
+    return result;
+  }
+
+  EAMV27428._();
+
+  factory EAMV27428.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27428()..mergeFromBuffer(data, registry);
+  factory EAMV27428.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27428()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27428',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27428.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'eamvt28686')
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt28687')
+    ..pPS(3, _omitFieldNames ? '' : 'eamvt28688')
+    ..pPS(4, _omitFieldNames ? '' : 'eamvt28689')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27428 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27428 copyWith(void Function(EAMV27428) updates) =>
+      super.copyWith((message) => updates(message as EAMV27428)) as EAMV27428;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27428() / EAMV27428.new instead')
+  static EAMV27428 create() => EAMV27428._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27428._();
+  @$core.override
+  EAMV27428 createEmptyInstance() => EAMV27428._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27428 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27428>(EAMV27428.$_createMessage);
+  static EAMV27428? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get eamvt28686 => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set eamvt28686($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasEamvt28686() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearEamvt28686() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt28687 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt28687($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt28687() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt28687() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $pb.PbList<$core.String> get eamvt28688 => $_getList(2);
+
+  @$pb.TagNumber(4)
+  $pb.PbList<$core.String> get eamvt28689 => $_getList(3);
+}
+
+class EAMV27430 extends $pb.GeneratedMessage {
+  factory EAMV27430({
+    $core.String? eamvt28692,
+  }) {
+    final result = EAMV27430._();
+    if (eamvt28692 != null) result.eamvt28692 = eamvt28692;
+    return result;
+  }
+
+  EAMV27430._();
+
+  factory EAMV27430.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27430()..mergeFromBuffer(data, registry);
+  factory EAMV27430.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27430()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27430',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27430.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'eamvt28692')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27430 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27430 copyWith(void Function(EAMV27430) updates) =>
+      super.copyWith((message) => updates(message as EAMV27430)) as EAMV27430;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27430() / EAMV27430.new instead')
+  static EAMV27430 create() => EAMV27430._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27430._();
+  @$core.override
+  EAMV27430 createEmptyInstance() => EAMV27430._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27430 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27430>(EAMV27430.$_createMessage);
+  static EAMV27430? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get eamvt28692 => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set eamvt28692($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasEamvt28692() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearEamvt28692() => $_clearField(1);
+}
+
+class EAMV27432 extends $pb.GeneratedMessage {
+  factory EAMV27432({
+    $core.Iterable<EAMV27431>? eamvt28701,
+  }) {
+    final result = EAMV27432._();
+    if (eamvt28701 != null) result.eamvt28701.addAll(eamvt28701);
+    return result;
+  }
+
+  EAMV27432._();
+
+  factory EAMV27432.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27432()..mergeFromBuffer(data, registry);
+  factory EAMV27432.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27432()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27432',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27432.$_createMessage)
+    ..pPM<EAMV27431>(1, _omitFieldNames ? '' : 'eamvt28701',
+        subBuilder: EAMV27431.$_createMessage)
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27432 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27432 copyWith(void Function(EAMV27432) updates) =>
+      super.copyWith((message) => updates(message as EAMV27432)) as EAMV27432;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27432() / EAMV27432.new instead')
+  static EAMV27432 create() => EAMV27432._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27432._();
+  @$core.override
+  EAMV27432 createEmptyInstance() => EAMV27432._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27432 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27432>(EAMV27432.$_createMessage);
+  static EAMV27432? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $pb.PbList<EAMV27431> get eamvt28701 => $_getList(0);
+}
+
+class EAMV27431 extends $pb.GeneratedMessage {
+  factory EAMV27431({
+    $core.String? eamvt28693,
+    $core.String? eamvt28694,
+    $core.String? eamvt28695,
+    $core.String? eamvt28696,
+    $core.String? eamvt28697,
+    $core.String? eamvt28698,
+    $core.String? eamvt28699,
+    $core.String? eamvt28700,
+  }) {
+    final result = EAMV27431._();
+    if (eamvt28693 != null) result.eamvt28693 = eamvt28693;
+    if (eamvt28694 != null) result.eamvt28694 = eamvt28694;
+    if (eamvt28695 != null) result.eamvt28695 = eamvt28695;
+    if (eamvt28696 != null) result.eamvt28696 = eamvt28696;
+    if (eamvt28697 != null) result.eamvt28697 = eamvt28697;
+    if (eamvt28698 != null) result.eamvt28698 = eamvt28698;
+    if (eamvt28699 != null) result.eamvt28699 = eamvt28699;
+    if (eamvt28700 != null) result.eamvt28700 = eamvt28700;
+    return result;
+  }
+
+  EAMV27431._();
+
+  factory EAMV27431.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27431()..mergeFromBuffer(data, registry);
+  factory EAMV27431.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EAMV27431()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EAMV27431',
+      package: const $pb.PackageName(_omitMessageNames
+          ? ''
+          : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
+      createEmptyInstance: EAMV27431.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'eamvt28693')
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt28694')
+    ..aOS(3, _omitFieldNames ? '' : 'eamvt28695')
+    ..aOS(4, _omitFieldNames ? '' : 'eamvt28696')
+    ..aOS(5, _omitFieldNames ? '' : 'eamvt28697')
+    ..aOS(6, _omitFieldNames ? '' : 'eamvt28698')
+    ..aOS(7, _omitFieldNames ? '' : 'eamvt28699')
+    ..aOS(8, _omitFieldNames ? '' : 'eamvt28700')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27431 clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EAMV27431 copyWith(void Function(EAMV27431) updates) =>
+      super.copyWith((message) => updates(message as EAMV27431)) as EAMV27431;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EAMV27431() / EAMV27431.new instead')
+  static EAMV27431 create() => EAMV27431._();
+  static $pb.GeneratedMessage $_createMessage() => EAMV27431._();
+  @$core.override
+  EAMV27431 createEmptyInstance() => EAMV27431._();
+  @$core.pragma('dart2js:noInline')
+  static EAMV27431 getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EAMV27431>(EAMV27431.$_createMessage);
+  static EAMV27431? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get eamvt28693 => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set eamvt28693($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasEamvt28693() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearEamvt28693() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt28694 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt28694($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt28694() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt28694() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $core.String get eamvt28695 => $_getSZ(2);
+  @$pb.TagNumber(3)
+  set eamvt28695($core.String value) => $_setString(2, value);
+  @$pb.TagNumber(3)
+  $core.bool hasEamvt28695() => $_has(2);
+  @$pb.TagNumber(3)
+  void clearEamvt28695() => $_clearField(3);
+
+  @$pb.TagNumber(4)
+  $core.String get eamvt28696 => $_getSZ(3);
+  @$pb.TagNumber(4)
+  set eamvt28696($core.String value) => $_setString(3, value);
+  @$pb.TagNumber(4)
+  $core.bool hasEamvt28696() => $_has(3);
+  @$pb.TagNumber(4)
+  void clearEamvt28696() => $_clearField(4);
+
+  @$pb.TagNumber(5)
+  $core.String get eamvt28697 => $_getSZ(4);
+  @$pb.TagNumber(5)
+  set eamvt28697($core.String value) => $_setString(4, value);
+  @$pb.TagNumber(5)
+  $core.bool hasEamvt28697() => $_has(4);
+  @$pb.TagNumber(5)
+  void clearEamvt28697() => $_clearField(5);
+
+  @$pb.TagNumber(6)
+  $core.String get eamvt28698 => $_getSZ(5);
+  @$pb.TagNumber(6)
+  set eamvt28698($core.String value) => $_setString(5, value);
+  @$pb.TagNumber(6)
+  $core.bool hasEamvt28698() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearEamvt28698() => $_clearField(6);
+
+  @$pb.TagNumber(7)
+  $core.String get eamvt28699 => $_getSZ(6);
+  @$pb.TagNumber(7)
+  set eamvt28699($core.String value) => $_setString(6, value);
+  @$pb.TagNumber(7)
+  $core.bool hasEamvt28699() => $_has(6);
+  @$pb.TagNumber(7)
+  void clearEamvt28699() => $_clearField(7);
+
+  @$pb.TagNumber(8)
+  $core.String get eamvt28700 => $_getSZ(7);
+  @$pb.TagNumber(8)
+  set eamvt28700($core.String value) => $_setString(7, value);
+  @$pb.TagNumber(8)
+  $core.bool hasEamvt28700() => $_has(7);
+  @$pb.TagNumber(8)
+  void clearEamvt28700() => $_clearField(8);
 }
 
 const $core.bool _omitFieldNames =
