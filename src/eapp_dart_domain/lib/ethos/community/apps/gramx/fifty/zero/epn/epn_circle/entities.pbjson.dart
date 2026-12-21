@@ -222,3 +222,18 @@ final $typed_data.Uint8List eAMV15007Descriptor = $convert.base64Decode(
     'CglFQU1WMTUwMDcSHgoKZWFtdnQxNTAyMRgBIAEoCVIKZWFtdnQxNTAyMRIeCgplYW12dDE1MD'
     'IyGAIgASgJUgplYW12dDE1MDIyEh4KCmVhbXZ0MTUwMjMYAyABKAlSCmVhbXZ0MTUwMjMSHgoK'
     'ZWFtdnQxNTAyNBgEIAEoCVIKZWFtdnQxNTAyNA==');
+
+@$core.Deprecated('Use eAMV15008Descriptor instead')
+const EAMV15008$json = {
+  '1': 'EAMV15008',
+  '2': [
+    {'1': 'eamvt15028', '3': 1, '4': 1, '5': 9, '10': 'eamvt15028'},
+    {'1': 'eamvt15029', '3': 2, '4': 1, '5': 9, '10': 'eamvt15029'},
+    {'1': 'eamvt15030', '3': 3, '4': 1, '5': 9, '10': 'eamvt15030'},
+  ],
+};
+
+/// Descriptor for `EAMV15008`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV15008Descriptor = $convert.base64Decode(
+    'CglFQU1WMTUwMDgSHgoKZWFtdnQxNTAyOBgBIAEoCVIKZWFtdnQxNTAyOBIeCgplYW12dDE1MD'
+    'I5GAIgASgJUgplYW12dDE1MDI5Eh4KCmVhbXZ0MTUwMzAYAyABKAlSCmVhbXZ0MTUwMzA=');
