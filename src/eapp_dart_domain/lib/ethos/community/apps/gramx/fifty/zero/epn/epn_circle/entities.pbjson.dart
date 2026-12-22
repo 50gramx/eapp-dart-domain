@@ -237,3 +237,56 @@ const EAMV15008$json = {
 final $typed_data.Uint8List eAMV15008Descriptor = $convert.base64Decode(
     'CglFQU1WMTUwMDgSHgoKZWFtdnQxNTAyOBgBIAEoCVIKZWFtdnQxNTAyOBIeCgplYW12dDE1MD'
     'I5GAIgASgJUgplYW12dDE1MDI5Eh4KCmVhbXZ0MTUwMzAYAyABKAlSCmVhbXZ0MTUwMzA=');
+
+@$core.Deprecated('Use eAMV15009Descriptor instead')
+const EAMV15009$json = {
+  '1': 'EAMV15009',
+  '2': [
+    {'1': 'eamvt15031', '3': 1, '4': 1, '5': 9, '10': 'eamvt15031'},
+  ],
+};
+
+/// Descriptor for `EAMV15009`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV15009Descriptor = $convert.base64Decode(
+    'CglFQU1WMTUwMDkSHgoKZWFtdnQxNTAzMRgBIAEoCVIKZWFtdnQxNTAzMQ==');
+
+@$core.Deprecated('Use eAMV15011Descriptor instead')
+const EAMV15011$json = {
+  '1': 'EAMV15011',
+  '2': [
+    {
+      '1': 'eamvt15037',
+      '3': 1,
+      '4': 3,
+      '5': 11,
+      '6': '.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15010',
+      '10': 'eamvt15037'
+    },
+    {'1': 'eamvt15038', '3': 2, '4': 1, '5': 9, '10': 'eamvt15038'},
+  ],
+};
+
+/// Descriptor for `EAMV15011`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV15011Descriptor = $convert.base64Decode(
+    'CglFQU1WMTUwMTESWQoKZWFtdnQxNTAzNxgBIAMoCzI5LmNvbW11bml0eS5hcHBzLmdyYW14Lm'
+    'ZpZnR5Lnplcm8uZXBuLmVwbl9jaXJjbGUuRUFNVjE1MDEwUgplYW12dDE1MDM3Eh4KCmVhbXZ0'
+    'MTUwMzgYAiABKAlSCmVhbXZ0MTUwMzg=');
+
+@$core.Deprecated('Use eAMV15010Descriptor instead')
+const EAMV15010$json = {
+  '1': 'EAMV15010',
+  '2': [
+    {'1': 'eamvt15032', '3': 1, '4': 1, '5': 9, '10': 'eamvt15032'},
+    {'1': 'eamvt15033', '3': 2, '4': 1, '5': 9, '10': 'eamvt15033'},
+    {'1': 'eamvt15034', '3': 3, '4': 1, '5': 9, '10': 'eamvt15034'},
+    {'1': 'eamvt15035', '3': 4, '4': 1, '5': 9, '10': 'eamvt15035'},
+    {'1': 'eamvt15036', '3': 5, '4': 1, '5': 8, '10': 'eamvt15036'},
+  ],
+};
+
+/// Descriptor for `EAMV15010`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eAMV15010Descriptor = $convert.base64Decode(
+    'CglFQU1WMTUwMTASHgoKZWFtdnQxNTAzMhgBIAEoCVIKZWFtdnQxNTAzMhIeCgplYW12dDE1MD'
+    'MzGAIgASgJUgplYW12dDE1MDMzEh4KCmVhbXZ0MTUwMzQYAyABKAlSCmVhbXZ0MTUwMzQSHgoK'
+    'ZWFtdnQxNTAzNRgEIAEoCVIKZWFtdnQxNTAzNRIeCgplYW12dDE1MDM2GAUgASgIUgplYW12dD'
+    'E1MDM2');
