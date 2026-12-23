@@ -69,6 +69,20 @@ class EAMV27397DiscoverServiceClient extends $grpc.Client {
     return $createUnaryCall(_$eAMC27215, request, options: options);
   }
 
+  $grpc.ResponseFuture<$0.EAMV27397> eAMC27300(
+    $0.EAMV27396 request, {
+    $grpc.CallOptions? options,
+  }) {
+    return $createUnaryCall(_$eAMC27300, request, options: options);
+  }
+
+  $grpc.ResponseFuture<$0.EAMV27397> eAMC27301(
+    $0.EAMV27396 request, {
+    $grpc.CallOptions? options,
+  }) {
+    return $createUnaryCall(_$eAMC27301, request, options: options);
+  }
+
   $grpc.ResponseFuture<$0.EAMV27397> eAMC27216(
     $0.EAMV27396 request, {
     $grpc.CallOptions? options,
@@ -124,6 +138,14 @@ class EAMV27397DiscoverServiceClient extends $grpc.Client {
       $0.EAMV27397.fromBuffer);
   static final _$eAMC27215 = $grpc.ClientMethod<$0.EAMV27396, $0.EAMV27397>(
       '/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397DiscoverService/EAMC27215',
+      ($0.EAMV27396 value) => value.writeToBuffer(),
+      $0.EAMV27397.fromBuffer);
+  static final _$eAMC27300 = $grpc.ClientMethod<$0.EAMV27396, $0.EAMV27397>(
+      '/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397DiscoverService/EAMC27300',
+      ($0.EAMV27396 value) => value.writeToBuffer(),
+      $0.EAMV27397.fromBuffer);
+  static final _$eAMC27301 = $grpc.ClientMethod<$0.EAMV27396, $0.EAMV27397>(
+      '/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397DiscoverService/EAMC27301',
       ($0.EAMV27396 value) => value.writeToBuffer(),
       $0.EAMV27397.fromBuffer);
   static final _$eAMC27216 = $grpc.ClientMethod<$0.EAMV27396, $0.EAMV27397>(
@@ -186,6 +208,20 @@ abstract class EAMV27397DiscoverServiceBase extends $grpc.Service {
     $addMethod($grpc.ServiceMethod<$0.EAMV27396, $0.EAMV27397>(
         'EAMC27215',
         eAMC27215_Pre,
+        false,
+        false,
+        ($core.List<$core.int> value) => $0.EAMV27396.fromBuffer(value),
+        ($0.EAMV27397 value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$0.EAMV27396, $0.EAMV27397>(
+        'EAMC27300',
+        eAMC27300_Pre,
+        false,
+        false,
+        ($core.List<$core.int> value) => $0.EAMV27396.fromBuffer(value),
+        ($0.EAMV27397 value) => value.writeToBuffer()));
+    $addMethod($grpc.ServiceMethod<$0.EAMV27396, $0.EAMV27397>(
+        'EAMC27301',
+        eAMC27301_Pre,
         false,
         false,
         ($core.List<$core.int> value) => $0.EAMV27396.fromBuffer(value),
@@ -265,6 +301,22 @@ abstract class EAMV27397DiscoverServiceBase extends $grpc.Service {
   }
 
   $async.Future<$0.EAMV27397> eAMC27215(
+      $grpc.ServiceCall call, $0.EAMV27396 request);
+
+  $async.Future<$0.EAMV27397> eAMC27300_Pre(
+      $grpc.ServiceCall $call, $async.Future<$0.EAMV27396> $request) async {
+    return eAMC27300($call, await $request);
+  }
+
+  $async.Future<$0.EAMV27397> eAMC27300(
+      $grpc.ServiceCall call, $0.EAMV27396 request);
+
+  $async.Future<$0.EAMV27397> eAMC27301_Pre(
+      $grpc.ServiceCall $call, $async.Future<$0.EAMV27396> $request) async {
+    return eAMC27301($call, await $request);
+  }
+
+  $async.Future<$0.EAMV27397> eAMC27301(
       $grpc.ServiceCall call, $0.EAMV27396 request);
 
   $async.Future<$0.EAMV27397> eAMC27216_Pre(
