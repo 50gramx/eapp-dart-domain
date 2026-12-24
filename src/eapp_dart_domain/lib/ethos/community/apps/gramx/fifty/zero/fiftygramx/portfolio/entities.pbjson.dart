@@ -246,12 +246,14 @@ const EAMV27011$json = {
   '1': 'EAMV27011',
   '2': [
     {'1': 'eamvt27039', '3': 1, '4': 1, '5': 9, '10': 'eamvt27039'},
+    {'1': 'eamvt72043', '3': 2, '4': 1, '5': 9, '10': 'eamvt72043'},
   ],
 };
 
 /// Descriptor for `EAMV27011`. Decode as a `google.protobuf.DescriptorProto`.
 final $typed_data.Uint8List eAMV27011Descriptor = $convert.base64Decode(
-    'CglFQU1WMjcwMTESHgoKZWFtdnQyNzAzORgBIAEoCVIKZWFtdnQyNzAzOQ==');
+    'CglFQU1WMjcwMTESHgoKZWFtdnQyNzAzORgBIAEoCVIKZWFtdnQyNzAzORIeCgplYW12dDcyMD'
+    'QzGAIgASgJUgplYW12dDcyMDQz');
 
 @$core.Deprecated('Use eAMV27012Descriptor instead')
 const EAMV27012$json = {
