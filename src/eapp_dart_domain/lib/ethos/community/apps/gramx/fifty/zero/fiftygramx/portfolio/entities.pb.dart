@@ -1188,9 +1188,11 @@ class EAMV27012 extends $pb.GeneratedMessage {
 class EAMV27020 extends $pb.GeneratedMessage {
   factory EAMV27020({
     $core.String? eamvt27043,
+    $core.String? eamvt72051,
   }) {
     final result = EAMV27020._();
     if (eamvt27043 != null) result.eamvt27043 = eamvt27043;
+    if (eamvt72051 != null) result.eamvt72051 = eamvt72051;
     return result;
   }
 
@@ -1210,6 +1212,7 @@ class EAMV27020 extends $pb.GeneratedMessage {
           : 'community.apps.gramx.fifty.zero.fiftygramx.portfolio'),
       createEmptyInstance: EAMV27020.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'eamvt27043')
+    ..aOS(2, _omitFieldNames ? '' : 'eamvt72051')
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1240,6 +1243,15 @@ class EAMV27020 extends $pb.GeneratedMessage {
   $core.bool hasEamvt27043() => $_has(0);
   @$pb.TagNumber(1)
   void clearEamvt27043() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get eamvt72051 => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set eamvt72051($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasEamvt72051() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearEamvt72051() => $_clearField(2);
 }
 
 class EAMV27021 extends $pb.GeneratedMessage {
