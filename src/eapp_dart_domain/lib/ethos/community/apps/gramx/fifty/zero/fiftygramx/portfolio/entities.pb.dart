@@ -4230,12 +4230,14 @@ class EAMV27048 extends $pb.GeneratedMessage {
     $core.String? eamvt27153,
     $core.String? eamvt27154,
     $core.String? eamvt27155,
+    $core.String? eamvt72084,
   }) {
     final result = EAMV27048._();
     if (eamvt27152 != null) result.eamvt27152 = eamvt27152;
     if (eamvt27153 != null) result.eamvt27153 = eamvt27153;
     if (eamvt27154 != null) result.eamvt27154 = eamvt27154;
     if (eamvt27155 != null) result.eamvt27155 = eamvt27155;
+    if (eamvt72084 != null) result.eamvt72084 = eamvt72084;
     return result;
   }
 
@@ -4258,6 +4260,7 @@ class EAMV27048 extends $pb.GeneratedMessage {
     ..aOS(2, _omitFieldNames ? '' : 'eamvt27153')
     ..aOS(3, _omitFieldNames ? '' : 'eamvt27154')
     ..aOS(4, _omitFieldNames ? '' : 'eamvt27155')
+    ..aOS(5, _omitFieldNames ? '' : 'eamvt72084')
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -4315,6 +4318,15 @@ class EAMV27048 extends $pb.GeneratedMessage {
   $core.bool hasEamvt27155() => $_has(3);
   @$pb.TagNumber(4)
   void clearEamvt27155() => $_clearField(4);
+
+  @$pb.TagNumber(5)
+  $core.String get eamvt72084 => $_getSZ(4);
+  @$pb.TagNumber(5)
+  set eamvt72084($core.String value) => $_setString(4, value);
+  @$pb.TagNumber(5)
+  $core.bool hasEamvt72084() => $_has(4);
+  @$pb.TagNumber(5)
+  void clearEamvt72084() => $_clearField(5);
 }
 
 class EAMV27050 extends $pb.GeneratedMessage {

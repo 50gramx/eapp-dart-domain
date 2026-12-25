@@ -1056,6 +1056,7 @@ const EAMV27048$json = {
     {'1': 'eamvt27153', '3': 2, '4': 1, '5': 9, '10': 'eamvt27153'},
     {'1': 'eamvt27154', '3': 3, '4': 1, '5': 9, '10': 'eamvt27154'},
     {'1': 'eamvt27155', '3': 4, '4': 1, '5': 9, '10': 'eamvt27155'},
+    {'1': 'eamvt72084', '3': 5, '4': 1, '5': 9, '10': 'eamvt72084'},
   ],
 };
 
@@ -1063,7 +1064,8 @@ const EAMV27048$json = {
 final $typed_data.Uint8List eAMV27048Descriptor = $convert.base64Decode(
     'CglFQU1WMjcwNDgSHgoKZWFtdnQyNzE1MhgBIAEoCVIKZWFtdnQyNzE1MhIeCgplYW12dDI3MT'
     'UzGAIgASgJUgplYW12dDI3MTUzEh4KCmVhbXZ0MjcxNTQYAyABKAlSCmVhbXZ0MjcxNTQSHgoK'
-    'ZWFtdnQyNzE1NRgEIAEoCVIKZWFtdnQyNzE1NQ==');
+    'ZWFtdnQyNzE1NRgEIAEoCVIKZWFtdnQyNzE1NRIeCgplYW12dDcyMDg0GAUgASgJUgplYW12dD'
+    'cyMDg0');
 
 @$core.Deprecated('Use eAMV27050Descriptor instead')
 const EAMV27050$json = {
