@@ -3224,6 +3224,14 @@ const EAMV27153$json = {
       '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27152',
       '10': 'eamvt27618'
     },
+    {
+      '1': 'eamvt72088',
+      '3': 6,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.ListValue',
+      '10': 'eamvt72088'
+    },
   ],
 };
 
@@ -3233,7 +3241,8 @@ final $typed_data.Uint8List eAMV27153Descriptor = $convert.base64Decode(
     'E1GAIgASgJUgplYW12dDI3NjE1Eh4KCmVhbXZ0Mjc2MTYYAyABKAlSCmVhbXZ0Mjc2MTYSHgoK'
     'ZWFtdnQyNzYxNxgEIAEoCVIKZWFtdnQyNzYxNxJfCgplYW12dDI3NjE4GAUgAygLMj8uY29tbX'
     'VuaXR5LmFwcHMuZ3JhbXguZmlmdHkuemVyby5maWZ0eWdyYW14LnBvcnRmb2xpby5FQU1WMjcx'
-    'NTJSCmVhbXZ0Mjc2MTg=');
+    'NTJSCmVhbXZ0Mjc2MTgSOgoKZWFtdnQ3MjA4OBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaX'
+    'N0VmFsdWVSCmVhbXZ0NzIwODg=');
 
 @$core.Deprecated('Use eAMV27152Descriptor instead')
 const EAMV27152$json = {
@@ -3376,6 +3385,14 @@ const EAMV27161$json = {
       '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27160',
       '10': 'eamvt27644'
     },
+    {
+      '1': 'eamvt72089',
+      '3': 6,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.ListValue',
+      '10': 'eamvt72089'
+    },
   ],
 };
 
@@ -3385,7 +3402,8 @@ final $typed_data.Uint8List eAMV27161Descriptor = $convert.base64Decode(
     'QxGAIgASgJUgplYW12dDI3NjQxEh4KCmVhbXZ0Mjc2NDIYAyABKAlSCmVhbXZ0Mjc2NDISHgoK'
     'ZWFtdnQyNzY0MxgEIAEoCVIKZWFtdnQyNzY0MxJfCgplYW12dDI3NjQ0GAUgAygLMj8uY29tbX'
     'VuaXR5LmFwcHMuZ3JhbXguZmlmdHkuemVyby5maWZ0eWdyYW14LnBvcnRmb2xpby5FQU1WMjcx'
-    'NjBSCmVhbXZ0Mjc2NDQ=');
+    'NjBSCmVhbXZ0Mjc2NDQSOgoKZWFtdnQ3MjA4ORgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaX'
+    'N0VmFsdWVSCmVhbXZ0NzIwODk=');
 
 @$core.Deprecated('Use eAMV27160Descriptor instead')
 const EAMV27160$json = {
