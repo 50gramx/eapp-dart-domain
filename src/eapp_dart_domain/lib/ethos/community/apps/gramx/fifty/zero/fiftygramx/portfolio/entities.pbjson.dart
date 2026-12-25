@@ -4418,6 +4418,14 @@ const EAMV27214$json = {
       '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27213',
       '10': 'eamvt27850'
     },
+    {
+      '1': 'eamvt72090',
+      '3': 8,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.ListValue',
+      '10': 'eamvt72090'
+    },
   ],
 };
 
@@ -4430,7 +4438,8 @@ final $typed_data.Uint8List eAMV27214Descriptor = $convert.base64Decode(
     'MTFSCmVhbXZ0Mjc4NDgSXwoKZWFtdnQyNzg0ORgGIAEoCzI/LmNvbW11bml0eS5hcHBzLmdyYW'
     '14LmZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3MjEyUgplYW12dDI3ODQ5'
     'El8KCmVhbXZ0Mjc4NTAYByABKAsyPy5jb21tdW5pdHkuYXBwcy5ncmFteC5maWZ0eS56ZXJvLm'
-    'ZpZnR5Z3JhbXgucG9ydGZvbGlvLkVBTVYyNzIxM1IKZWFtdnQyNzg1MA==');
+    'ZpZnR5Z3JhbXgucG9ydGZvbGlvLkVBTVYyNzIxM1IKZWFtdnQyNzg1MBI6CgplYW12dDcyMDkw'
+    'GAggASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZVIKZWFtdnQ3MjA5MA==');
 
 @$core.Deprecated('Use eAMV27211Descriptor instead')
 const EAMV27211$json = {
@@ -4674,6 +4683,14 @@ const EAMV27226$json = {
       '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27225',
       '10': 'eamvt27897'
     },
+    {
+      '1': 'eamvt72091',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.ListValue',
+      '10': 'eamvt72091'
+    },
   ],
 };
 
@@ -4684,7 +4701,9 @@ final $typed_data.Uint8List eAMV27226Descriptor = $convert.base64Decode(
     'ZWFtdnQyNzg5NRgEIAEoCVIKZWFtdnQyNzg5NRJfCgplYW12dDI3ODk2GAUgAygLMj8uY29tbX'
     'VuaXR5LmFwcHMuZ3JhbXguZmlmdHkuemVyby5maWZ0eWdyYW14LnBvcnRmb2xpby5FQU1WMjcy'
     'MjRSCmVhbXZ0Mjc4OTYSXwoKZWFtdnQyNzg5NxgGIAEoCzI/LmNvbW11bml0eS5hcHBzLmdyYW'
-    '14LmZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3MjI1UgplYW12dDI3ODk3');
+    '14LmZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3MjI1UgplYW12dDI3ODk3'
+    'EjoKCmVhbXZ0NzIwOTEYByABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlUgplYW12dD'
+    'cyMDkx');
 
 @$core.Deprecated('Use eAMV27224Descriptor instead')
 const EAMV27224$json = {
@@ -4872,6 +4891,14 @@ const EAMV27236$json = {
       '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27235',
       '10': 'eamvt27934'
     },
+    {
+      '1': 'eamvt72092',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.ListValue',
+      '10': 'eamvt72092'
+    },
   ],
 };
 
@@ -4882,7 +4909,9 @@ final $typed_data.Uint8List eAMV27236Descriptor = $convert.base64Decode(
     'ZWFtdnQyNzkzMhgEIAEoCVIKZWFtdnQyNzkzMhJfCgplYW12dDI3OTMzGAUgAygLMj8uY29tbX'
     'VuaXR5LmFwcHMuZ3JhbXguZmlmdHkuemVyby5maWZ0eWdyYW14LnBvcnRmb2xpby5FQU1WMjcy'
     'MzRSCmVhbXZ0Mjc5MzMSXwoKZWFtdnQyNzkzNBgGIAEoCzI/LmNvbW11bml0eS5hcHBzLmdyYW'
-    '14LmZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3MjM1UgplYW12dDI3OTM0');
+    '14LmZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3MjM1UgplYW12dDI3OTM0'
+    'EjoKCmVhbXZ0NzIwOTIYByABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlUgplYW12dD'
+    'cyMDky');
 
 @$core.Deprecated('Use eAMV27234Descriptor instead')
 const EAMV27234$json = {
@@ -5085,6 +5114,14 @@ const EAMV27247$json = {
       '6': '.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27246',
       '10': 'eamvt27975'
     },
+    {
+      '1': 'eamvt72093',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.ListValue',
+      '10': 'eamvt72093'
+    },
   ],
 };
 
@@ -5095,7 +5132,9 @@ final $typed_data.Uint8List eAMV27247Descriptor = $convert.base64Decode(
     'ZWFtdnQyNzk3MxgEIAEoCVIKZWFtdnQyNzk3MxJfCgplYW12dDI3OTc0GAUgAygLMj8uY29tbX'
     'VuaXR5LmFwcHMuZ3JhbXguZmlmdHkuemVyby5maWZ0eWdyYW14LnBvcnRmb2xpby5FQU1WMjcy'
     'NDVSCmVhbXZ0Mjc5NzQSXwoKZWFtdnQyNzk3NRgGIAEoCzI/LmNvbW11bml0eS5hcHBzLmdyYW'
-    '14LmZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3MjQ2UgplYW12dDI3OTc1');
+    '14LmZpZnR5Lnplcm8uZmlmdHlncmFteC5wb3J0Zm9saW8uRUFNVjI3MjQ2UgplYW12dDI3OTc1'
+    'EjoKCmVhbXZ0NzIwOTMYByABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlUgplYW12dD'
+    'cyMDkz');
 
 @$core.Deprecated('Use eAMV27245Descriptor instead')
 const EAMV27245$json = {
