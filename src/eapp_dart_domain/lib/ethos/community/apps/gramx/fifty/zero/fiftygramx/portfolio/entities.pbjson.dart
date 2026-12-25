@@ -400,6 +400,7 @@ const EAMV27022$json = {
       '6': '.google.protobuf.ListValue',
       '10': 'eamvt27056'
     },
+    {'1': 'eamvt72053', '3': 7, '4': 1, '5': 9, '10': 'eamvt72053'},
   ],
 };
 
@@ -409,7 +410,7 @@ final $typed_data.Uint8List eAMV27022Descriptor = $convert.base64Decode(
     'UyGAIgASgJUgplYW12dDI3MDUyEh4KCmVhbXZ0MjcwNTMYAyABKAlSCmVhbXZ0MjcwNTMSHgoK'
     'ZWFtdnQyNzA1NBgEIAEoCVIKZWFtdnQyNzA1NBIeCgplYW12dDI3MDU1GAUgASgJUgplYW12dD'
     'I3MDU1EjoKCmVhbXZ0MjcwNTYYBiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlUgpl'
-    'YW12dDI3MDU2');
+    'YW12dDI3MDU2Eh4KCmVhbXZ0NzIwNTMYByABKAlSCmVhbXZ0NzIwNTM=');
 
 @$core.Deprecated('Use eAMV27023Descriptor instead')
 const EAMV27023$json = {
