@@ -34759,12 +34759,16 @@ class EAMV27385 extends $pb.GeneratedMessage {
     $0.ListValue? eamvt28513,
     $core.String? eamvt28514,
     $core.String? eamvt28515,
+    $0.ListValue? eamvt72094,
+    $0.ListValue? eamvt72095,
   }) {
     final result = EAMV27385._();
     if (eamvt28512 != null) result.eamvt28512 = eamvt28512;
     if (eamvt28513 != null) result.eamvt28513 = eamvt28513;
     if (eamvt28514 != null) result.eamvt28514 = eamvt28514;
     if (eamvt28515 != null) result.eamvt28515 = eamvt28515;
+    if (eamvt72094 != null) result.eamvt72094 = eamvt72094;
+    if (eamvt72095 != null) result.eamvt72095 = eamvt72095;
     return result;
   }
 
@@ -34789,6 +34793,10 @@ class EAMV27385 extends $pb.GeneratedMessage {
         subBuilder: $0.ListValue.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'eamvt28514')
     ..aOS(4, _omitFieldNames ? '' : 'eamvt28515')
+    ..aOM<$0.ListValue>(5, _omitFieldNames ? '' : 'eamvt72094',
+        subBuilder: $0.ListValue.$_createMessage)
+    ..aOM<$0.ListValue>(6, _omitFieldNames ? '' : 'eamvt72095',
+        subBuilder: $0.ListValue.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -34850,6 +34858,28 @@ class EAMV27385 extends $pb.GeneratedMessage {
   $core.bool hasEamvt28515() => $_has(3);
   @$pb.TagNumber(4)
   void clearEamvt28515() => $_clearField(4);
+
+  @$pb.TagNumber(5)
+  $0.ListValue get eamvt72094 => $_getN(4);
+  @$pb.TagNumber(5)
+  set eamvt72094($0.ListValue value) => $_setField(5, value);
+  @$pb.TagNumber(5)
+  $core.bool hasEamvt72094() => $_has(4);
+  @$pb.TagNumber(5)
+  void clearEamvt72094() => $_clearField(5);
+  @$pb.TagNumber(5)
+  $0.ListValue ensureEamvt72094() => $_ensure(4);
+
+  @$pb.TagNumber(6)
+  $0.ListValue get eamvt72095 => $_getN(5);
+  @$pb.TagNumber(6)
+  set eamvt72095($0.ListValue value) => $_setField(6, value);
+  @$pb.TagNumber(6)
+  $core.bool hasEamvt72095() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearEamvt72095() => $_clearField(6);
+  @$pb.TagNumber(6)
+  $0.ListValue ensureEamvt72095() => $_ensure(5);
 }
 
 class EAMV27390 extends $pb.GeneratedMessage {

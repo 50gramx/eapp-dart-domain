@@ -7936,6 +7936,22 @@ const EAMV27385$json = {
     },
     {'1': 'eamvt28514', '3': 3, '4': 1, '5': 9, '10': 'eamvt28514'},
     {'1': 'eamvt28515', '3': 4, '4': 1, '5': 9, '10': 'eamvt28515'},
+    {
+      '1': 'eamvt72094',
+      '3': 5,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.ListValue',
+      '10': 'eamvt72094'
+    },
+    {
+      '1': 'eamvt72095',
+      '3': 6,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.ListValue',
+      '10': 'eamvt72095'
+    },
   ],
 };
 
@@ -7944,7 +7960,9 @@ final $typed_data.Uint8List eAMV27385Descriptor = $convert.base64Decode(
     'CglFQU1WMjczODUSNwoKZWFtdnQyODUxMhgBIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3'
     'RSCmVhbXZ0Mjg1MTISOgoKZWFtdnQyODUxMxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0'
     'VmFsdWVSCmVhbXZ0Mjg1MTMSHgoKZWFtdnQyODUxNBgDIAEoCVIKZWFtdnQyODUxNBIeCgplYW'
-    '12dDI4NTE1GAQgASgJUgplYW12dDI4NTE1');
+    '12dDI4NTE1GAQgASgJUgplYW12dDI4NTE1EjoKCmVhbXZ0NzIwOTQYBSABKAsyGi5nb29nbGUu'
+    'cHJvdG9idWYuTGlzdFZhbHVlUgplYW12dDcyMDk0EjoKCmVhbXZ0NzIwOTUYBiABKAsyGi5nb2'
+    '9nbGUucHJvdG9idWYuTGlzdFZhbHVlUgplYW12dDcyMDk1');
 
 @$core.Deprecated('Use eAMV27390Descriptor instead')
 const EAMV27390$json = {
